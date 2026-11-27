@@ -1,0 +1,38 @@
+{
+  "id": "xerrdialogue_demo_conversation",
+  "name": "xerrdialogue_demo_conversation",
+  "type": "sequence",
+  "priority": 0,
+  "entries": [
+    {
+      "id": "xerrdialogue_demo_1",
+      "name": "xerrdialogue_demo_1",
+      "type": "tuziz_xerr_spoken",
+      "criteria": [],
+      "modifiers": [],
+      "triggers": [
+        "xerrdialogue_demo_2"
+      ],
+      "speaker": "xerrdialogue_demo_speaker",
+      "text": "Look out past the ridge.\nThe lantern marks the path.",
+      "duration": 900,
+      "step": "1 / 2",
+      "layout": "xerrdialogue_spoken",
+      "leftClick": true
+    },
+    {
+      "id": "xerrdialogue_demo_2",
+      "name": "xerrdialogue_demo_2",
+      "type": "tuziz_xerr_spoken",
+      "criteria": [],
+      "modifiers": [],
+      "triggers": [],
+      "speaker": "xerrdialogue_demo_speaker",
+      "text": "Follow the lantern.\nI'll meet you at the bridge.",
+      "duration": 900,
+      "step": "2 / 2",
+      "layout": "xerrdialogue_spoken",
+      "leftClick": true
+    }
+  ]
+}

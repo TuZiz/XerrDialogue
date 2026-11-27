@@ -1,0 +1,5 @@
+# Image schema 1. 284×60 GUI pixels, transparent corners.
+img:
+  panel:
+    path: 'panel'
+    height: 60

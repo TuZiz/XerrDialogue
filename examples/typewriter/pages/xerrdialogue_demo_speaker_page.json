@@ -1,0 +1,14 @@
+{
+  "id": "xerrdialogue_demo_speaker_page",
+  "name": "xerrdialogue_demo_speaker_page",
+  "type": "static",
+  "priority": 0,
+  "entries": [
+    {
+      "id": "xerrdialogue_demo_speaker",
+      "name": "Observatory",
+      "type": "simple_speaker",
+      "displayName": "<#AEE8F5>Observatory"
+    }
+  ]
+}

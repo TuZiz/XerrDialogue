@@ -1,0 +1,65 @@
+# Layout schema 1 (Xerr reserves root keys for layout IDs).
+defaults:
+  font: 'pixel'
+xerrdialogue_spoken:
+  panel:
+    anchor:
+      x: 50
+      y: 100
+    x: -142
+    y: 118
+    layer: 0
+    image:
+      namespace: 'xerrdialogue'
+      basename: 'dialogue'
+      id: 'panel'
+  speaker:
+    anchor:
+      x: 50
+      y: 100
+    x: -131
+    y: 108
+    layer: 20
+    value: '{{ get speaker }}'
+  first-line:
+    anchor:
+      x: 50
+      y: 100
+    x: -131
+    y: 95
+    layer: 20
+    value: '{{ get line1 }}'
+  second-line:
+    anchor:
+      x: 50
+      y: 100
+    x: -131
+    y: 84
+    layer: 20
+    value: '{{ get line2 }}'
+  controls:
+    anchor:
+      x: 50
+      y: 100
+    x: -131
+    y: 71
+    layer: 20
+    value: '{{ get controls }}'
+  hint:
+    anchor:
+      x: 50
+      y: 100
+    x: 130
+    y: 71
+    align: 'right'
+    layer: 20
+    value: '{{ get hint }}'
+  step:
+    anchor:
+      x: 50
+      y: 100
+    x: 130
+    y: 108
+    align: 'right'
+    layer: 20
+    value: '{{ get step }}'
