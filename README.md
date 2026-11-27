@@ -4,6 +4,20 @@
 
 XerrDialogue is a Typewriter extension that renders spoken dialogue in Xerr HUD layouts.
 
+## 对话预览 / Dialogue preview
+
+**中文**
+
+![中文观星台对话，含页码、按键提示和继续操作](docs/demo-zh.png)
+
+**English**
+
+![English observatory dialogue with a page counter, input hint, and continue prompt](docs/demo-en.png)
+
+两张图均使用仓库附带的 Xerr 布局和贴图离线渲染。英文文案来自隔离服验证，中文展示同一段对白的本地化效果。
+
+Both previews were rendered offline using the included Xerr layout and texture. The English dialogue comes from the test server run, and the Chinese preview shows a translation of the same dialogue.
+
 ## 兼容版本
 
 已针对 **Purpur 26.3-2655 / Java 25 / Typewriter 0.9.0-beta-177 / Basic 0.9.0 / Xerr 2.3.0** 构建。Typewriter 的 beta 扩展格式有版本依赖，升级前请核对引擎版本。
